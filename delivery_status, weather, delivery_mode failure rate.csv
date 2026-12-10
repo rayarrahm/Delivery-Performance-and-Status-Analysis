@@ -1,0 +1,25 @@
+delivery_mode,weather_condition,Total_status,Total,failure_rate
+Express,Stormy,210,1029,20.41
+Express,Rainy,201,1048,19.18
+Express,Foggy,181,1023,17.69
+Same Day,Stormy,159,1052,15.11
+Same Day,Rainy,107,1014,10.55
+Express,Hot,110,1059,10.39
+Express,Cold,101,1021,9.89
+Express,Clear,96,1053,9.12
+Same Day,Foggy,69,1045,6.6
+Same Day,Clear,35,1069,3.27
+Same Day,Cold,30,1066,2.81
+Same Day,Hot,24,1033,2.32
+Two Day,Stormy,5,1082,0.46
+Standard,Clear,0,971,0
+Standard,Cold,0,1035,0
+Standard,Foggy,0,1092,0
+Standard,Hot,0,1017,0
+Standard,Rainy,0,1036,0
+Standard,Stormy,0,1035,0
+Two Day,Clear,0,1031,0
+Two Day,Cold,0,1036,0
+Two Day,Foggy,0,1059,0
+Two Day,Hot,0,1021,0
+Two Day,Rainy,0,1073,0

@@ -1,0 +1,5 @@
+delivery_mode,Total_status_failed,Total,Failure_rate
+Express,899,6233,14.42
+Same Day,424,6279,6.75
+Standard,0,6186,0
+Two Day,5,6302,0.08
